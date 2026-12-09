@@ -1,4 +1,4 @@
-# Termux System Update
+# Termux System Update ✅️
 
 Automated Bash script for Termux that installs/updates Cla>
 
